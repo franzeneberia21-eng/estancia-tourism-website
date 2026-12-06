@@ -1,92 +1,102 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f7fbfa;
-    color: #243b40;
-    line-height: 1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-/* HEADER */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #263b42;
+    background: #f5f9f8;
+}
 
 header {
     background: #073b4c;
     color: white;
-    padding: 18px 5%;
+    min-height: 75px;
+    padding: 15px 6%;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .logo {
-    font-size: 23px;
+    color: white;
+    font-size: 25px;
     font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
 }
 
 .logo span {
-    color: #f4b66b;
+    color: #83d5d0;
 }
 
 nav {
     display: flex;
-    gap: 5px;
+    align-items: center;
+    gap: 18px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 9px 11px;
-    border-radius: 5px;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 nav a:hover,
 nav a.active {
-    background: #087e8b;
+    color: #83d5d0;
 }
 
 .menu-toggle {
     display: none;
-    background: none;
+    border: none;
+    background: transparent;
     color: white;
-    border: 1px solid white;
-    padding: 7px 12px;
-    font-size: 20px;
+    font-size: 26px;
     cursor: pointer;
 }
 
-/* HOME HERO */
-
 .hero {
-    min-height: 500px;
+    min-height: 550px;
     background:
-        linear-gradient(rgba(3, 48, 62, .72),
-                        rgba(3, 48, 62, .72)),
-        url("images/estancia-hero.jpg");
-
-    background-position: center;
-    background-size: cover;
-
+        linear-gradient(rgba(0, 35, 45, 0.55), rgba(0, 35, 45, 0.65)),
+        url("images/estancia-hero.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
+    padding: 60px 8%;
     color: white;
-    padding: 30px;
 }
 
 .hero-content {
-    max-width: 750px;
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: #d17b58;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 10px;
 }
 
 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 15px;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
 }
 
 .hero p {
@@ -94,85 +104,52 @@ nav a.active {
     margin-bottom: 25px;
 }
 
-/* BUTTONS */
-
 .btn {
     display: inline-block;
-    background: #ef8354;
+    background: #e67e52;
     color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
     text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 25px;
     font-weight: bold;
-    margin-top: 15px;
+    transition: 0.3s;
+    border: none;
 }
 
 .btn:hover {
-    background: #d96d42;
+    background: #c85e37;
+    transform: translateY(-2px);
 }
-
-/* PAGE BANNER */
-
-.page-banner {
-    background: linear-gradient(120deg, #073b4c, #087e8b);
-    color: white;
-    text-align: center;
-    padding: 65px 20px;
-}
-
-.page-banner h1 {
-    font-size: 40px;
-    margin-bottom: 10px;
-}
-
-.page-banner p {
-    font-size: 17px;
-}
-
-/* CONTENT */
 
 .section {
-    max-width: 1100px;
-    margin: auto;
-    padding: 55px 25px;
+    padding: 65px 8%;
 }
 
-.section h2 {
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.section h2,
+.feature h2 {
     color: #073b4c;
-    margin-bottom: 18px;
-    margin-top: 20px;
-    font-size: 28px;
+    font-size: 30px;
+    margin-bottom: 15px;
 }
 
-.section p {
-    margin-bottom: 18px;
-    text-align: justify;
-}
-
-.featured-image {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-bottom: 25px;
-}
-
-/* CARDS */
-
-.cards {
+.card-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
-    margin-top: 30px;
 }
 
 .card {
     background: white;
-    border-radius: 12px;
+    border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0,0,0,.09);
-    padding-bottom: 20px;
-    transition: .3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
 }
 
 .card:hover {
@@ -181,92 +158,123 @@ nav a.active {
 
 .card img {
     width: 100%;
-    height: 210px;
+    height: 220px;
     object-fit: cover;
+    display: block;
 }
 
-.card h3 {
-    color: #087e8b;
-    margin: 15px;
+.card-content {
+    padding: 22px;
 }
 
-.card p {
-    margin: 0 15px 15px;
+.card-content h3 {
+    color: #073b4c;
+    margin-bottom: 10px;
 }
 
-.card a {
-    color: #087e8b;
-    margin: 15px;
+.card-content a {
+    color: #d66c43;
     text-decoration: none;
     font-weight: bold;
+    display: inline-block;
+    margin-top: 12px;
 }
 
-/* INFORMATION BOX */
-
-.info-box {
-    background: #e4f3f1;
-    padding: 25px;
-    border-left: 5px solid #087e8b;
-    border-radius: 8px;
-    margin: 25px 0;
+.feature {
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    background: #e5f1ef;
 }
 
-.info-box p {
-    margin-bottom: 12px;
+.feature img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
-.info-box a {
-    color: #087e8b;
-    overflow-wrap: anywhere;
+.feature .btn {
+    margin-top: 20px;
 }
 
-.note {
-    color: #765b42;
-    background: #fff4e6;
-    padding: 15px;
-    border-left: 4px solid #ef8354;
-    margin-top: 25px;
-}
-
-/* HIGHLIGHT SECTION */
-
-.highlight {
-    background: #dff1ed;
+.page-banner {
+    padding: 75px 8%;
     text-align: center;
-    padding: 55px 20px;
+    background: #0c5665;
+    color: white;
 }
 
-.highlight h2 {
-    color: #073b4c;
-    margin-bottom: 12px;
+.page-banner h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
 }
 
-/* FOOTER */
+.page-banner p {
+    color: #e3f3f0;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.two-column img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.two-column p {
+    margin-bottom: 15px;
+}
+
+.wide-image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.notice {
+    margin-top: 25px;
+    padding: 15px;
+    background: #e5f1ef;
+    border-left: 4px solid #0c5665;
+    border-radius: 4px;
+}
+
+.map-container {
+    min-height: 350px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 10px;
+}
 
 footer {
     background: #073b4c;
     color: white;
     text-align: center;
-    padding: 25px;
-    margin-top: 30px;
+    padding: 25px 15px;
 }
 
 footer p {
     margin: 5px;
+    font-size: 14px;
 }
 
-/* GOOGLE MAP */
-
-iframe {
-    border-radius: 10px;
-    margin-top: 15px;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 900px) {
+@media (max-width: 950px) {
     header {
-        gap: 15px;
+        flex-wrap: wrap;
     }
 
     .menu-toggle {
@@ -277,40 +285,47 @@ iframe {
         display: none;
         width: 100%;
         flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 0;
     }
 
     nav.show {
         display: flex;
     }
 
-    nav a {
-        display: block;
-        padding: 12px;
-    }
-
-    .cards {
-        grid-template-columns: repeat(2, 1fr);
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
     .hero {
-        min-height: 400px;
+        min-height: 450px;
+        padding: 45px 7%;
     }
 
-    .hero h1 {
-        font-size: 32px;
+    .section,
+    .feature {
+        padding: 45px 7%;
     }
 
-    .page-banner h1 {
-        font-size: 30px;
-    }
-
-    .cards {
+    .card-grid,
+    .feature,
+    .two-column {
         grid-template-columns: 1fr;
     }
 
-    .featured-image {
-        height: 230px;
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .section h2,
+    .feature h2 {
+        font-size: 26px;
+    }
+
+    .card img {
+        height: 210px;
     }
 }

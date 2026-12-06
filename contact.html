@@ -1,91 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Find the location and publicly listed municipal contact details of Estancia, Iloilo.">
-    <title>Contact | Estancia Tourism</title>
+    <title>Contact and Location | Estancia, Iloilo</title>
+    <meta name="description" content="Find the location of Estancia, Iloilo, and information for contacting the local municipality.">
+    <meta name="keywords" content="Contact Estancia Iloilo, Estancia municipality location, Estancia Iloilo map">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://franzeneberia21-eng.github.io/estancia-tourism-website/contact.html">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-
 <header>
-    <div class="logo">ESTANCIA <span>TOURISM</span></div>
-    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <a href="index.html" class="logo">Estancia <span>Iloilo</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
     <nav id="navbar">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="history.html">History</a>
-        <a href="seafood.html">Seafood Heritage</a>
+        <a href="index.html">Home</a><a href="about.html">About</a>
+        <a href="history.html">History</a><a href="seafood.html">Seafood</a>
         <a href="tourist-spots.html">Tourist Spots</a>
-        <a href="culture-food.html">Culture & Food</a>
-        <a class="active" href="contact.html">Contact</a>
+        <a href="culture-food.html">Culture & Food</a><a class="active" href="contact.html">Contact</a>
     </nav>
 </header>
 
-<section class="page-banner">
-    <h1>Contact and Location</h1>
-    <p>Find Estancia and connect with the municipal government.</p>
-</section>
+<main>
+    <section class="page-banner">
+        <h1>Contact and Location</h1>
+        <p>Find Estancia, Iloilo and learn how to reach the municipality.</p>
+    </section>
 
-<section class="section">
-    <h2>Municipal Contact Information</h2>
+    <section class="section two-column">
+        <div>
+            <h2>Visit Estancia</h2>
+            <p>Estancia is located in the province of Iloilo, Philippines.</p>
 
-    <div class="info-box">
-        <p><strong>Municipality:</strong> Estancia, Iloilo</p>
+            <h3>Municipal Contact Information</h3>
+            <p>Email: <a href="mailto:estancialgu1@gmail.com">estancialgu1@gmail.com</a></p>
+            <p>Telephone: (033) 397-0231</p>
+            <p>Website information: Please verify contact details with the municipal government before relying on them.</p>
 
-        <p><strong>Email:</strong>
-            <a href="mailto:mayorbianca.estancia@gmail.com">
-                mayorbianca.estancia@gmail.com
-            </a>
-        </p>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Estancia+Iloilo+Philippines" target="_blank" rel="noopener">View on Google Maps</a>
+        </div>
 
-        <p><strong>Additional Email:</strong>
-            <a href="mailto:estancialgu1@gmail.com">
-                estancialgu1@gmail.com
-            </a>
-        </p>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps?q=Estancia,Iloilo,Philippines&output=embed"
+                title="Map showing Estancia, Iloilo"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+</main>
 
-        <p><strong>Telephone:</strong>
-            <a href="tel:+63339770231">(033) 397-0231</a>
-        </p>
-
-        <p><strong>Facebook:</strong>
-            <a href="https://www.facebook.com/profile.php?id=61577939821051"
-               target="_blank" rel="noopener">
-               Visit Estancia LGU Facebook
-            </a>
-        </p>
-
-        <p><strong>Location:</strong> Estancia, Iloilo, Philippines</p>
-    </div>
-
-    <h2>Find Us on Google Maps</h2>
-
-    <iframe
-        src="https://www.google.com/maps?q=Estancia,Iloilo,Philippines&output=embed"
-        width="100%"
-        height="350"
-        style="border:0;"
-        loading="lazy"
-        allowfullscreen>
-    </iframe>
-
-    <p>
-        <a class="btn"
-           href="https://www.google.com/maps/search/?api=1&query=Estancia+Iloilo+Philippines"
-           target="_blank" rel="noopener">
-           Open Google Maps
-        </a>
-    </p>
-
-    <p class="note">These are publicly listed municipal contact details. Please verify their current accuracy and the Facebook page with the LGU before publishing. This is an independent student project, not an official municipal website.</p>
-</section>
-
-<footer>
-    <p>© 2026 Estancia Seafood Heritage & Tourism</p>
-</footer>
-
-<script src="script.js"></script>
+<footer><p>© 2026 Estancia Seafood Heritage & Tourism Website</p></footer>
 </body>
 </html>
